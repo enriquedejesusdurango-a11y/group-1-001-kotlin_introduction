@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test" tests="1" skipped="1" failures="0" errors="0" timestamp="2025-08-19T21:59:23.158Z" hostname="FREDY-GOMEZ" time="1.37">
+  <properties/>
+  <testcase name="smokeTest()" classname="Test" time="1.37">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
